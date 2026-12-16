@@ -1,0 +1,4 @@
+<firmware>
+    <step operation="flash" partition="boot">boot.img</step>
+    <step operation="flash" partition="dtbo">dtbo.img</step>
+</firmware>
